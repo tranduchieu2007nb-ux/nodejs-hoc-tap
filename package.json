@@ -1,0 +1,23 @@
+{
+  "name": "nodejs-hoc-tap",
+  "version": "1.0.0",
+  "description": "nodejs-hoc-tap",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tranduchieu2007nb-ux/nodejs-hoc-tap.git"
+  },
+  "keywords": [
+    "nodejs",
+    "java"
+  ],
+  "author": "tranduchieu",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tranduchieu2007nb-ux/nodejs-hoc-tap/issues"
+  },
+  "homepage": "https://github.com/tranduchieu2007nb-ux/nodejs-hoc-tap#readme"
+}
